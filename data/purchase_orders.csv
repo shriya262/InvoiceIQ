@@ -1,0 +1,21 @@
+po_number,vendor_id,po_date,currency,po_amount_before_tax,tax_rate_percent,status,tolerance_percent,ship_to
+PO-1001,V001,2026-11-20,INR,105000.00,18,Approved,2,Bengaluru HQ
+PO-1002,V005,2026-11-21,INR,34000.00,18,Approved,2,Bengaluru HQ
+PO-1003,V003,2026-11-23,INR,21000.00,18,Approved,2,Bengaluru Warehouse
+PO-1004,V003,2026-11-24,INR,21000.00,18,Approved,2,Mysuru Warehouse
+PO-1005,V002,2026-11-24,INR,416000.00,18,Approved,2,Bengaluru HQ
+PO-1006,V006,2026-11-10,INR,35000.00,18,Approved,2,Bengaluru HQ
+PO-1007,V007,2026-11-25,INR,23500.00,18,Approved,2,Bengaluru HQ
+PO-1008,V004,2026-11-26,INR,45000.00,18,Approved,2,Bengaluru HQ
+PO-1009,V008,2026-10-05,INR,18000.00,18,Approved,2,Bengaluru HQ
+PO-1010,V005,2026-12-14,INR,57000.00,18,Pending Approval,2,Bengaluru HQ
+PO-1011,V001,2026-11-28,INR,14000.00,18,Approved,2,Bengaluru HQ
+PO-1012,V004,2026-08-28,INR,200000.00,18,Approved,2,Bengaluru HQ
+PO-1013,V002,2026-11-29,INR,44000.00,18,Approved,2,Bengaluru HQ
+PO-1014,V001,2026-11-30,INR,78000.00,18,Approved,2,Bengaluru HQ
+PO-1015,V006,2026-12-01,INR,50000.00,18,Approved,2,Bengaluru HQ
+PO-1016,V003,2026-12-01,INR,18000.00,18,Approved,2,Bengaluru Warehouse
+PO-1017,V002,2026-10-30,INR,75000.00,18,Approved,2,Bengaluru HQ
+PO-1018,V002,2026-12-02,INR,72000.00,18,Approved,2,Bengaluru HQ
+PO-1019,V005,2026-12-03,INR,36000.00,18,Approved,2,Bengaluru HQ
+PO-1020,V005,2026-12-04,INR,10000.00,18,Approved,2,Bengaluru HQ

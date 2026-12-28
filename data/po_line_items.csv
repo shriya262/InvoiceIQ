@@ -1,0 +1,24 @@
+po_number,line_number,description,quantity,unit_price,line_amount
+PO-1001,1,Ergonomic office chair,10,4500.00,45000.00
+PO-1001,2,Office desk 120 cm,5,12000.00,60000.00
+PO-1002,1,LED ceiling panel 18W,40,850.00,34000.00
+PO-1003,1,Corrugated carton 18x12x12 in,500,42.00,21000.00
+PO-1004,1,Corrugated carton 18x12x12 in,500,42.00,21000.00
+PO-1005,1,Business laptop 14 inch 16GB,8,52000.00,416000.00
+PO-1006,1,Road freight Chennai to Bengaluru,5,7000.00,35000.00
+PO-1007,1,A4 colour brochure,2000,11.00,22000.00
+PO-1007,2,Business cards box of 100,50,30.00,1500.00
+PO-1008,1,Deep cleaning per floor,3,15000.00,45000.00
+PO-1009,1,Airport transfer Bengaluru,10,1800.00,18000.00
+PO-1010,1,UPS battery 12V 100Ah,6,9500.00,57000.00
+PO-1011,1,Whiteboard 6x4 ft,4,3500.00,14000.00
+PO-1012,1,Housekeeping service per month,10,20000.00,200000.00
+PO-1013,1,Wireless keyboard,20,1500.00,30000.00
+PO-1013,2,Wireless mouse,20,700.00,14000.00
+PO-1014,1,A4 copier paper box,60,1300.00,78000.00
+PO-1015,1,Warehouse shifting service,1,50000.00,50000.00
+PO-1016,1,BOPP packing tape roll 65m,300,60.00,18000.00
+PO-1017,1,Server support November 2026,1,75000.00,75000.00
+PO-1018,1,Design software licence 1 year,12,6000.00,72000.00
+PO-1019,1,Copper cable roll 90m,15,2400.00,36000.00
+PO-1020,1,"Electrical repair work, labour and material",1,10000.00,10000.00

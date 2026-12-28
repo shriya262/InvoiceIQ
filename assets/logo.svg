@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="32" viewBox="0 0 150 32">
+  <rect x="1" y="4" width="20" height="24" rx="4" fill="#8CC4EE"/>
+  <path d="M6 16l4 4 7-8" fill="none" stroke="#14293D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="30" y="22.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">InvoiceIQ</text>
+</svg>

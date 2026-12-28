@@ -1,0 +1,4 @@
+history_id,vendor_id,invoice_number,invoice_date,po_number,quantity,amount_before_tax,tax_amount,total_amount,currency,outcome,processed_at
+H001,V006,NL/2026/0415,2026-11-18,PO-1006,5,35000.00,6300.00,41300.00,INR,Approve,2026-11-20 11:05
+H002,V004,GFS-101,2026-11-30,PO-1012,3,60000.00,10800.00,70800.00,INR,Approve,2026-12-01 10:12
+H003,V002,BIT-2026-077,2026-12-01,PO-1017,1,75000.00,13500.00,88500.00,INR,Approve,2026-12-02 15:40
